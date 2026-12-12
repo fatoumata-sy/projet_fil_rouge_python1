@@ -18,6 +18,9 @@ if age<16:
 elif matricule in matricules:
     print("Erreur : ce matricule existe déjà.") 
 
+elif filiere not in filieres:
+    print("Erreur : cette filière n'existe pas.")
+    
 else:
     matricules.append(matricule) 
 
