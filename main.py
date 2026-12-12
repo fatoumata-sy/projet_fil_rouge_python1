@@ -1,5 +1,10 @@
 matricules=[]
 
+filieres = ("GELO", "SRT", "DevWeb")
+
+print("Filières :", filieres)
+print("Nombre de filières :", len(filieres))
+
 print("_____ GESTION DES ETUDIANTS _____")
 matricule=input("Entrez le matricule : ")
 nom=input("Entrez le nom : ")
@@ -11,7 +16,7 @@ if age<16:
     print("Erreur : l'âge doit être supérieur ou égal à 16 ans.")
 
 elif matricule in matricules:
-    print("Erreur : ce matricule existe déjà.")
+    print("Erreur : ce matricule existe déjà.") 
 
 else:
     matricules.append(matricule) 
