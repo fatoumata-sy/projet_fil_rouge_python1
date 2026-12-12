@@ -25,3 +25,18 @@ else:
     print("Prénom :", prenom)
     print("Age :", age)
     print("Filière :", filiere)
+
+choix = 0
+while choix != 7:
+    print("=" * 40)
+    print("        GESTION DES ETUDIANTS")
+    print("=" * 40)
+    print("1. Ajouter un étudiant")
+    print("2. Afficher les étudiants")
+    print("3. Rechercher un étudiant")
+    print("4. Enregistrer les notes")
+    print("5. Afficher le bulletin d'un étudiant")
+    print("6. Afficher les statistiques")
+    print("7. Quitter")
+    print("=" * 40)
+    choix = int(input("Votre choix : "))
