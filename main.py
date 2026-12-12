@@ -16,6 +16,14 @@ elif matricule in matricules:
 else:
     matricules.append(matricule) 
 
+    etudiant = {
+            "matricule": matricule,
+            "nom": nom,
+            "prenom": prenom,
+            "age": age,
+            "filiere": filiere
+        }
+
     print("Etudiant enregistré avec succès !")       
 
 
@@ -40,3 +48,5 @@ while choix != 7:
     print("7. Quitter")
     print("=" * 40)
     choix = int(input("Votre choix : "))
+
+    
