@@ -18,7 +18,7 @@ if age < 16:
     print("Erreur : l'âge doit être supérieur ou égal à 16 ans.")
 elif matricule in matricules:
     print("Erreur : ce matricule existe déjà.")
-elif filiere not in filieres:   # Question 9
+elif filiere not in filieres:   
     print("Erreur : cette filière n'existe pas.")
 else:
     matricules.append(matricule)
@@ -26,7 +26,7 @@ else:
     etudiant = {"matricule": matricule, "nom": nom, "prenom": prenom,
                 "age": age, "filiere": filiere}
     etudiants.append(etudiant)   
-    print("Etudiant enregistré avec succès !")
+    print("\nEtudiant enregistré avec succès !")
 
     
     print("\n_____ RESUME DE L'ETUDIANT _____")
@@ -78,5 +78,6 @@ while choix != 7:
         print("----- LISTE DES ETUDIANTS -----")
         for etudiant in etudiants:
             print(etudiant)
-        
-       
+        print("Nombre total d'étudiants :", len(etudiants))
+                
+            
