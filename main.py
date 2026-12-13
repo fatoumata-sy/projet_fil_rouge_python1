@@ -98,3 +98,9 @@ while choix != 7:
                     print(etudiant)
         else:
             print("Cet étudiant n'appartient pas à la liste.")
+
+        indice = int(input("Indice de l'étudiant (à partir de 0) : "))
+        if indice >= 0 and indice < len(etudiants):
+            print(etudiants[indice])
+        else:
+            print("Indice invalide.")    
