@@ -75,9 +75,15 @@ while choix != 7:
 
     elif choix == 2:
         
-        print("----- LISTE DES ETUDIANTS -----")
+        print("_____ LISTE DES ETUDIANTS _____")
         for etudiant in etudiants:
             print(etudiant)
         print("Nombre total d'étudiants :", len(etudiants))
                 
-            
+        matricules.sort()
+        print("_____ LISTE TRIEE PAR MATRICULE _____")
+        for matricule in matricules:
+            for etudiant in etudiants:
+                if etudiant["matricule"] == matricule:
+                    print(etudiant)   
+                    
