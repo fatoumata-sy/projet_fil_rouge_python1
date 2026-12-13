@@ -86,4 +86,10 @@ while choix != 7:
             for etudiant in etudiants:
                 if etudiant["matricule"] == matricule:
                     print(etudiant)   
-                    
+
+    elif choix == 3:
+        
+        recherche = input("Matricule recherché : ")
+        if recherche in matricules:
+            print("Cet étudiant appartient à la liste.")
+            
