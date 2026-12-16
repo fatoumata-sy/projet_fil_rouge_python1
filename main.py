@@ -134,3 +134,35 @@ while choix != 7:
                 print("Moyenne :", moyenne)
         else:
             print("Erreur : ce matricule n'existe pas.")
+
+
+    elif choix == 5:
+        matricule_bulletin = input("Saisissez le matricule de l'étudiant : ")
+        if matricule_bulletin in matricules:
+            for etudiant in etudiants:
+                if etudiant["matricule"] == matricule_bulletin:
+                    notes = etudiant["notes"]
+                    moyenne = (notes["Python"] + notes["Mathématiques"] + notes["Anglais"]) / 3
+                    moyenne = round(moyenne, 2)
+
+                    print("=" * 34)
+                    print("        BULLETIN DE NOTES")
+                    print("=" * 34)
+                    print("Matricule :", etudiant["matricule"])
+                    print("Nom :", etudiant["nom"])
+                    print("Prénom :", etudiant["prenom"])
+                    print("\nMatières \t Notes")
+                    print("-" * 34)
+                    print("Python \t\t", notes["Python"])
+                    print("Mathématiques \t", notes["Mathématiques"])
+                    print("Anglais \t", notes["Anglais"])
+                    print("-" * 34)
+                    print("Moyenne générale", moyenne)
+                    if moyenne >= 10:
+                        print("\nDécision : ADMIS")
+                    else:
+                        print("Décision : AJOURNE")
+                    print("=" * 34)
+        else:
+            print("Erreur : ce matricule n'existe pas.")
+
