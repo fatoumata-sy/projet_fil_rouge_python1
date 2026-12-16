@@ -129,3 +129,8 @@ while choix != 7:
                 for etudiant in etudiants:
                     if etudiant["matricule"] == matricule_notes:
                         etudiant["notes"] = notes
+
+                moyenne = (notes["Python"] + notes["Mathématiques"] + notes["Anglais"]) / 3
+                print("Moyenne :", moyenne)
+        else:
+            print("Erreur : ce matricule n'existe pas.")
