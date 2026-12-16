@@ -113,3 +113,11 @@ while choix != 7:
             note_python = int(input("Saisir la note de Python : "))
             note_maths = int(input("Saisir la note de Mathématiques : "))
             note_anglais = int(input("Saisir la note d'Anglais : "))
+
+            if note_python < 0 or note_python > 20:
+                print("Erreur : la note de Python doit être comprise entre 0 et 20.")
+            elif note_maths < 0 or note_maths > 20:
+                print("Erreur : la note de Mathématiques doit être comprise entre 0 et 20.")
+            elif note_anglais < 0 or note_anglais > 20:
+                print("Erreur : la note d'Anglais doit être comprise entre 0 et 20.")
+            else:
