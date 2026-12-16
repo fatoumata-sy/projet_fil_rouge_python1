@@ -121,3 +121,11 @@ while choix != 7:
             elif note_anglais < 0 or note_anglais > 20:
                 print("Erreur : la note d'Anglais doit être comprise entre 0 et 20.")
             else:
+                notes = {
+                    "Python": note_python,
+                    "Mathématiques": note_maths,
+                    "Anglais": note_anglais
+                }
+                for etudiant in etudiants:
+                    if etudiant["matricule"] == matricule_notes:
+                        etudiant["notes"] = notes
