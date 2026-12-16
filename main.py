@@ -72,7 +72,8 @@ while choix != 7:
                         "age": age, "filiere": filiere}
             etudiants.append(etudiant)
             print("Etudiant enregistré avec succès !")
-
+            
+ 
     elif choix == 2:
         
         print("_____ LISTE DES ETUDIANTS _____")
@@ -104,3 +105,11 @@ while choix != 7:
             print(etudiants[indice])
         else:
             print("Indice invalide.")    
+
+    elif choix == 4:
+        matricule_notes = input("Saisissez le matricule de l'étudiant : ")
+        if matricule_notes in matricules:
+
+            note_python = int(input("Saisir la note de Python : "))
+            note_maths = int(input("Saisir la note de Mathématiques : "))
+            note_anglais = int(input("Saisir la note d'Anglais : "))
