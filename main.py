@@ -5,6 +5,9 @@ filieres = ("GELO", "SRT", "DevWeb")
 print("Filières :", filieres)
 print("Nombre de filières :", len(filieres))
 
+moyenne3 = lambda a, b, c: (a + b + c) / 3
+
+print("Test de la lambda : moyenne de 17, 13 et 15 =", round(moyenne3(15, 12, 16), 2))
 
 def afficher_menu():
     print("=" * 40)
