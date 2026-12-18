@@ -38,3 +38,15 @@
 ## Bulletin de notes
 
 ![Bulletin](captures/Bulletin.png)
+
+## Statistiques de la classe
+
+![Statistiques](captures/statistique.png)
+
+## Refactorisation du programme
+
+![Refactorisation](captures/refac.png)
+
+## Fonction lambda
+
+![Fonction](captures/lambda.png)
