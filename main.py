@@ -166,3 +166,41 @@ while choix != 7:
         else:
             print("Erreur : ce matricule n'existe pas.")
 
+
+    elif choix == 6:
+        moyennes = []
+        admis = 0
+        ajournes = 0
+        for etudiant in etudiants:
+            if "notes" in etudiant:
+                notes = etudiant["notes"]
+                moyenne = round((notes["Python"] + notes["Mathématiques"] + notes["Anglais"]) / 3, 2)
+                moyennes.append(moyenne)
+                if moyenne >= 10:
+                    admis += 1
+                else:
+                    ajournes += 1
+
+        print("=" * 34)
+        print("    STATISTIQUES DE LA CLASSE")
+        print("=" * 34)
+        print("Nombre d'étudiants :", len(etudiants))
+        print("Étudiants évalués :", len(moyennes))
+        print("Étudiants admis :", admis)
+        print("Étudiants ajournés :", ajournes)
+
+        if len(moyennes) > 0:
+            total = 0
+            for m in moyennes:
+                total += m
+            print("\nMoyenne de la classe :", round(total / len(moyennes), 2))
+            print("Meilleure moyenne :", max(moyennes))
+            print("Plus faible moyenne :", min(moyennes))
+            print("\nÉtudiants ayant une moyenne >= 15 :")
+            for etudiant in etudiants:
+                if "notes" in etudiant:
+                    notes = etudiant["notes"]
+                    moyenne = round((notes["Python"] + notes["Mathématiques"] + notes["Anglais"]) / 3, 2)
+                    if moyenne >= 15:
+                        print("-", etudiant["prenom"], etudiant["nom"], ":", moyenne)
+        print("=" * 34)
